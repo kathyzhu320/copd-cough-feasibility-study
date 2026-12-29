@@ -1,0 +1,89 @@
+{
+  "dataset": "Cough-COPD (CC), Zenodo v2, DOI:10.5281/zenodo.14881818",
+  "initial_counts": {
+    "test_0": 127,
+    "test_1": 45,
+    "train_0": 505,
+    "train_1": 176
+  },
+  "usable_counts": {
+    "test_0": 127,
+    "test_1": 45,
+    "train_0": 505,
+    "train_1": 176
+  },
+  "failed_recordings": 0,
+  "exact_duplicate_audit": {
+    "cross_split_train_files_removed": 0,
+    "within_train_files_removed": 0,
+    "within_test_files_removed": 0
+  },
+  "median_duration_s": {
+    "test_0": 6.698,
+    "test_1": 7.96,
+    "train_0": 6.933,
+    "train_1": 7.018
+  },
+  "training_cv": {
+    "acoustic": {
+      "folds": 5,
+      "balanced_accuracy_mean": 0.6935352820996386,
+      "balanced_accuracy_std": 0.022318060067579283
+    },
+    "duration_only": {
+      "folds": 5,
+      "balanced_accuracy_mean": 0.5426119754832627,
+      "balanced_accuracy_std": 0.0370476655963519
+    }
+  },
+  "held_out_test": {
+    "acoustic": {
+      "n": 172,
+      "copd_n": 45,
+      "tn": 98,
+      "fp": 29,
+      "fn": 15,
+      "tp": 30,
+      "balanced_accuracy": 0.7191601049868765,
+      "sensitivity": 0.6666666666666666,
+      "specificity": 0.7716535433070866,
+      "precision": 0.5084745762711864,
+      "f1": 0.5769230769230769,
+      "roc_auc": 0.7641294838145232
+    },
+    "duration_only": {
+      "n": 172,
+      "copd_n": 45,
+      "tn": 97,
+      "fp": 30,
+      "fn": 20,
+      "tp": 25,
+      "balanced_accuracy": 0.6596675415573053,
+      "sensitivity": 0.5555555555555556,
+      "specificity": 0.7637795275590551,
+      "precision": 0.45454545454545453,
+      "f1": 0.5,
+      "roc_auc": 0.6548556430446195
+    },
+    "majority_class": {
+      "n": 172,
+      "copd_n": 45,
+      "tn": 127,
+      "fp": 0,
+      "fn": 45,
+      "tp": 0,
+      "balanced_accuracy": 0.5,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5
+    }
+  },
+  "versions": {
+    "librosa": "0.11.0",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}
