@@ -13,6 +13,9 @@
     "train_1": 176
   },
   "failed_recordings": 0,
+  "audio_format": {
+    "48000_Hz_2_channels": 853
+  },
   "exact_duplicate_audit": {
     "cross_split_train_files_removed": 0,
     "within_train_files_removed": 0,
