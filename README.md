@@ -9,9 +9,13 @@ Assess whether the public [Cough-COPD (CC) dataset](https://doi.org/10.5281/zeno
 | [`COPD_Cough_Feasibility.ipynb`](COPD_Cough_Feasibility.ipynb) | Run the full analysis in Google Colab or a compatible Jupyter environment. |
 | [`src/cc_study.py`](src/cc_study.py) | Index recordings, extract features, audit exact duplicates, and evaluate models. |
 | [`results/results.json`](results/results.json) | Inspect aggregate counts and recorded model metrics. |
-| [`reports/scientific_summary.md`](reports/scientific_summary.md) | Read the one-page research summary. |
+| [`reports/scientific_summary.pdf`](reports/scientific_summary.pdf) ([Markdown](reports/scientific_summary.md)) | Read the one-page research summary. |
 | [`reports/research_significance.md`](reports/research_significance.md) | Read the 150–200-word significance statement. |
 | [`requirements.txt`](requirements.txt) | Install the Python dependencies. |
+
+## Main finding
+
+Observe a held-out balanced accuracy of **0.719** for the acoustic baseline, compared with **0.660** for recording duration alone and **0.500** for the majority-class control. Read these as preliminary file-level results: duration itself carries some predictive information, and participant independence cannot be verified from the archive.
 
 ## Reproduce the analysis
 
