@@ -1,0 +1,7 @@
+# Research significance
+
+Investigating COPD through cough audio could provide a low-cost, non-invasive complement to established respiratory assessment. Exploring this dataset can help determine whether cough recordings contain measurable differences worth studying and whether a practical collection protocol could capture them consistently. Comparing acoustic features with a duration-only control is particularly useful: a strong duration result would suggest that recording procedures, rather than respiratory physiology alone, may explain some classification performance.
+
+Using the public Cough-COPD dataset also exposes the questions a larger study must answer. Establishing participant-level separation would help prevent repeated recordings from the same person appearing in both development and evaluation groups. Documenting age, smoking history, recording devices, environment, medication, and coexisting respiratory disease would allow researchers to examine confounding and subgroup performance. Collecting coughs prospectively from multiple sites and verifying COPD status against accepted clinical criteria would test whether any signal generalizes beyond the original archive.
+
+Treating the present work as a feasibility analysis keeps its contribution specific: identify usable data, test a reproducible baseline, expose plausible shortcuts, and define evidence needed before considering a clinical application.
